@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { PageHeader } from "@/components/page-header";
 import { WHY_SPONSOR } from "@/content/sponsoring";
+import { PHOTOS } from "@/content/photos";
 
 export const metadata = { title: "Pourquoi sponsoriser Contact Expo Africa" };
 
@@ -35,10 +36,11 @@ export default function PourquoiSponsoriserPage() {
         <div className="container-page grid gap-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">
             <Image
-              src="https://images.unsplash.com/photo-1559223607-a43c990c692c?auto=format&fit=crop&w=1200&q=80"
-              alt="Stand exposant"
+              src={PHOTOS.sponsor}
+              alt="Public Contact Expo Africa 2022"
               width={900}
               height={700}
+              sizes="(min-width:1024px) 40vw, 100vw"
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-soft"
             />
           </div>

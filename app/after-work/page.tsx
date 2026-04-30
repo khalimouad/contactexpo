@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
+import { PHOTOS } from "@/content/photos";
 
 export const metadata = { title: "After Work de la relation client" };
 
@@ -25,10 +26,11 @@ export default function AfterWorkPage() {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Image
-              src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1400&q=80"
-              alt="After Work"
+              src={PHOTOS.afterWork}
+              alt="After Work de la relation client à Abidjan"
               width={1200}
               height={800}
+              sizes="(min-width:1024px) 60vw, 100vw"
               className="aspect-[3/2] w-full rounded-3xl object-cover shadow-soft"
             />
             <div className="mt-8 grid gap-4 sm:grid-cols-2">

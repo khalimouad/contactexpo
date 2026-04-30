@@ -1,15 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import { EVENT } from "@/content/event";
+import { PHOTOS } from "@/content/photos";
 
 export function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-ink-900 text-white">
       <Image
-        src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=2000&q=80"
+        src={PHOTOS.heroBg}
         alt=""
         fill
         priority
+        sizes="100vw"
         className="object-cover opacity-40"
       />
       <div className="absolute inset-0 bg-hero-grad" aria-hidden />
@@ -54,10 +56,11 @@ export function Hero() {
             <div className="absolute -right-10 bottom-10 h-48 w-48 rounded-full border border-white/10" />
             <div className="overflow-hidden rounded-3xl border border-white/10 shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=1200&q=80"
-                alt="Conférence Contact Expo Africa"
+                src={PHOTOS.heroCard}
+                alt="Cérémonie Contact Expo Africa 2022"
                 width={780}
                 height={950}
+                sizes="(min-width:1024px) 40vw, 100vw"
                 className="aspect-[4/5] w-full object-cover"
               />
             </div>

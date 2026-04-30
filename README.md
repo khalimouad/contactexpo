@@ -16,6 +16,20 @@ par Qualivoire Conseil).
 - **Redirects** 301 depuis l'ancienne arbo WordPress
 - Optimisé pour le déploiement sur **Vercel** (Fluid Compute, ISR par défaut)
 
+## Crédits photo
+
+Le site officiel `contactexpo.net` est protégé par un challenge anti-bot
+qui bloque tout téléchargement automatisé. Les photos affichées ici
+proviennent de la couverture presse de l'événement par
+[abidjan.net](https://news.abidjan.net) :
+
+- 22 photos de la 5ᵉ édition (ouverture, 2019)
+- 34 photos de la 6ᵉ édition (octobre 2022, Radisson Blu)
+
+À remplacer par les photos officielles de Qualivoire Conseil avant la
+mise en production. Tous les visuels sont stockés dans `public/images/`
+et référencés via `content/photos.ts` pour faciliter la substitution.
+
 ## Palette
 
 Couleurs extraites du site officiel + drapeau ivoirien :

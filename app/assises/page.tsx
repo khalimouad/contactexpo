@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { PageHeader } from "@/components/page-header";
+import { PHOTOS } from "@/content/photos";
 
 export const metadata = { title: "Assises de la relation client" };
 
@@ -64,10 +65,11 @@ export default function AssisesPage() {
           </div>
           <aside className="lg:col-span-5 lg:sticky lg:top-28">
             <Image
-              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=80"
-              alt="Assises"
+              src={PHOTOS.assises}
+              alt="Assises de la relation client — Contact Expo Africa"
               width={900}
               height={1100}
+              sizes="(min-width:1024px) 40vw, 100vw"
               className="aspect-[4/5] w-full rounded-3xl object-cover shadow-soft"
             />
             <div className="mt-6 rounded-3xl bg-ink-900 p-6 text-white">

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { PageHeader } from "@/components/page-header";
+import { PHOTOS } from "@/content/photos";
 
 export default function TendancesPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -19,10 +20,11 @@ export default function TendancesPage() {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <Image
-              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
-              alt="Rapport tendances"
+              src={PHOTOS.tendances}
+              alt="Présentation des tendances de la relation client"
               width={1000}
               height={700}
+              sizes="(min-width:1024px) 50vw, 100vw"
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-soft"
             />
             <div className="mt-6 grid gap-3 sm:grid-cols-3">

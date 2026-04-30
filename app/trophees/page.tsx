@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { PageHeader } from "@/components/page-header";
 import { LAUREATS_2023 } from "@/content/laureats";
+import { PHOTOS } from "@/content/photos";
 
 export const metadata = { title: "Trophées Élites de la relation client" };
 
@@ -23,10 +24,11 @@ export default function TropheesPage() {
         <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-6">
             <Image
-              src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80"
-              alt="Cérémonie de remise des trophées"
+              src={PHOTOS.trophyCeremony}
+              alt="Remise des Trophées Élites — Contact Expo Africa 2022"
               width={1000}
               height={750}
+              sizes="(min-width:1024px) 50vw, 100vw"
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-soft"
             />
           </div>

@@ -8,6 +8,7 @@ import { LAUREATS_2023 } from "@/content/laureats";
 import { SPEAKERS } from "@/content/agenda";
 import { SPONSORS, PARTNERS, TESTIMONIALS } from "@/content/sponsors";
 import { EVENT } from "@/content/event";
+import { PHOTOS } from "@/content/photos";
 
 const PILLAR_ICONS: Record<string, string> = {
   trophees:
@@ -38,10 +39,11 @@ export default function HomePage() {
           <div className="lg:col-span-5">
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&q=80"
-                alt="Salon Contact Expo"
+                src={PHOTOS.about}
+                alt="Stage des Assises de la relation client, Contact Expo Africa 2022"
                 width={900}
                 height={700}
+                sizes="(min-width:1024px) 40vw, 100vw"
                 className="aspect-[4/3] w-full rounded-3xl object-cover shadow-soft"
               />
               <div className="absolute -bottom-6 -right-6 hidden rounded-2xl border border-ink-100 bg-white p-5 shadow-soft md:block">
@@ -159,21 +161,16 @@ export default function HomePage() {
         </div>
         <div className="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
           {SPEAKERS.slice(0, 5).map((s, i) => {
-            const portraits = [
-              "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80",
-              "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
-              "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=80",
-              "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80",
-              "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=600&q=80",
-            ];
+            const portraits = PHOTOS.speakerStage;
             return (
             <article key={s.name} className="group">
               <div className="relative overflow-hidden rounded-2xl">
                 <Image
-                  src={portraits[i]}
-                  alt={s.name}
+                  src={portraits[i % portraits.length]}
+                  alt={`Scène Contact Expo Africa — ${s.name}`}
                   width={400}
                   height={520}
+                  sizes="(min-width:1024px) 18vw, 50vw"
                   className="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink-900/80 via-transparent" />
@@ -191,9 +188,10 @@ export default function HomePage() {
       {/* Trophées teaser */}
       <section className="relative isolate overflow-hidden bg-ink-900 py-24 text-white">
         <Image
-          src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=2000&q=80"
+          src={PHOTOS.trophyTeaserBg}
           alt=""
           fill
+          sizes="100vw"
           className="object-cover opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-ink-900 via-ink-900/90" />

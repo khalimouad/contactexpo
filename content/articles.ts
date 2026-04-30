@@ -1,3 +1,5 @@
+import { PHOTOS } from "./photos";
+
 export type Article = {
   slug: string;
   title: string;
@@ -7,6 +9,8 @@ export type Article = {
   cover: string;
 };
 
+const C = PHOTOS.articleCovers;
+
 export const ARTICLES: Article[] = [
   {
     slug: "cie-trophee-categorie-innovation",
@@ -15,7 +19,7 @@ export const ARTICLES: Article[] = [
     excerpt:
       "La Compagnie Ivoirienne d'Électricité a été récompensée pour ses efforts d'innovation dans la relation client lors de l'édition 2022.",
     category: "Trophées",
-    cover: "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80",
+    cover: C[0],
   },
   {
     slug: "qualivoire-conseil-formation-relation-client",
@@ -24,7 +28,7 @@ export const ARTICLES: Article[] = [
     excerpt:
       "Qualivoire Conseil renforce les capacités des managers ivoiriens autour de la culture client et de la performance opérationnelle.",
     category: "Formation",
-    cover: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+    cover: C[1],
   },
   {
     slug: "after-work-relation-client",
@@ -32,7 +36,7 @@ export const ARTICLES: Article[] = [
     date: "2020-06-23",
     excerpt: "Retour sur la première édition de l'After-Work à Abidjan, un format détendu pour parler de culture client.",
     category: "Événement",
-    cover: "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=80",
+    cover: C[2],
   },
   {
     slug: "cote-divoire-1ere-edition-afterwork",
@@ -40,7 +44,7 @@ export const ARTICLES: Article[] = [
     date: "2020-06-23",
     excerpt: "Le rendez-vous incontournable des managers de l'expérience client à Abidjan.",
     category: "Événement",
-    cover: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80",
+    cover: C[3],
   },
   {
     slug: "marketing-relationnel-relation-client",
@@ -48,7 +52,7 @@ export const ARTICLES: Article[] = [
     date: "2020-06-04",
     excerpt: "Analyse des leviers du marketing relationnel pour fidéliser les clients sur la durée.",
     category: "Décryptage",
-    cover: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80",
+    cover: C[4],
   },
   {
     slug: "francais-souhaitent-teletravail",
@@ -56,7 +60,7 @@ export const ARTICLES: Article[] = [
     date: "2020-04-18",
     excerpt: "Une étude révèle un changement profond du rapport au travail à distance.",
     category: "Études",
-    cover: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80",
+    cover: C[5],
   },
   {
     slug: "amazon-paiement-main",
@@ -64,7 +68,7 @@ export const ARTICLES: Article[] = [
     date: "2020-01-24",
     excerpt: "Amazon One veut transformer le paiement en geste : la paume comme carte.",
     category: "Innovation",
-    cover: "https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=1200&q=80",
+    cover: C[6],
   },
   {
     slug: "92-pourcent-ivoiriens-insatisfaits",
@@ -72,7 +76,7 @@ export const ARTICLES: Article[] = [
     date: "2019-12-25",
     excerpt: "L'enquête nationale révèle un fossé entre les attentes des clients et la qualité perçue.",
     category: "Études",
-    cover: "https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1200&q=80",
+    cover: C[7],
   },
   {
     slug: "contact-expo-2019-cie-vision-2020",
@@ -80,7 +84,7 @@ export const ARTICLES: Article[] = [
     date: "2019-12-25",
     excerpt: "La CIE a partagé ses orientations stratégiques pour les années à venir lors du salon.",
     category: "Édition",
-    cover: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&q=80",
+    cover: C[8],
   },
   {
     slug: "contact-expo-2018-cie-prix-innovation",
@@ -88,6 +92,6 @@ export const ARTICLES: Article[] = [
     date: "2019-11-01",
     excerpt: "Retour sur l'édition 2018 et les marques distinguées par les Trophées.",
     category: "Trophées",
-    cover: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80",
+    cover: C[9],
   },
 ];
