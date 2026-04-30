@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-500: 38 122 72;
+    --accent-500: 247 127 0;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-ink-800 antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  ::selection {
+    @apply bg-brand-500/20 text-brand-700;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-ink-900;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply btn bg-accent-500 text-white shadow-soft hover:bg-accent-600 focus-visible:ring-accent-500;
+  }
+
+  .btn-secondary {
+    @apply btn bg-brand-500 text-white shadow-soft hover:bg-brand-600 focus-visible:ring-brand-500;
+  }
+
+  .btn-outline {
+    @apply btn border border-ink-200 bg-white text-ink-800 hover:border-brand-500 hover:text-brand-600 focus-visible:ring-brand-500;
+  }
+
+  .btn-ghost-light {
+    @apply btn bg-white/10 text-white backdrop-blur hover:bg-white/20 focus-visible:ring-white;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-brand-600;
+  }
+
+  .eyebrow-light {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-accent-300;
+  }
+
+  .card {
+    @apply rounded-2xl border border-ink-100 bg-white p-6 shadow-soft transition-shadow hover:shadow-lg;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-bold text-ink-900 sm:text-4xl;
+  }
+
+  .prose-light a {
+    @apply text-brand-500 underline-offset-4 hover:underline;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .mask-fade-r {
+    mask-image: linear-gradient(to right, black 70%, transparent);
+  }
+}
